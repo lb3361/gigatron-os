@@ -143,7 +143,7 @@ static BYTE lastc;
 
 static void cmdsend(register BYTE c, register DWORD arg)
 {
-    BYTE buf[6];    
+    BYTE buf[6];
     register BYTE n;
 #if CMDVERBOSE
     cprintf("CMD %d: ", lastc = c);
@@ -258,7 +258,7 @@ DSTATUS disk_initialize (BYTE drv)
     register UINT tmr;
     register DSTATUS s;
     BYTE buf[4];
-    
+
     if (drv & 0xfe)
         return RES_NOTRDY;
     Drive = drv;
@@ -314,7 +314,7 @@ DRESULT disk_read (BYTE drv,        /* Physical drive nmuber to identify the dri
 {
     register BYTE c;
     register DWORD sect = (DWORD)sector;
-    
+
     if (drv & 0xfe)
         return RES_PARERR;
     if (Stat[drv] & (STA_NOINIT|STA_NODISK))

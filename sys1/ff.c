@@ -881,7 +881,7 @@ static DWORD tchar2uni (	/* Returns a character in UTF-16 encoding (>=0x10000 on
 		wc = ff_oem2uni(wc, CODEPAGE);	/* ANSI/OEM ==> Unicode */
 		if (wc == 0) return 0xFFFFFFFF;	/* Invalid code? */
 	}
-	
+
 	uc = wc;
 
 #endif
@@ -6859,7 +6859,7 @@ int f_printf (
 			break;
 
 		case 'O':					/* Unsigned octal */
-			r = 8; 
+			r = 8;
 			break;
 
 		case 'D':					/* Signed decimal */
